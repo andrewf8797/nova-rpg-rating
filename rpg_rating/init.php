@@ -199,7 +199,7 @@ if (! class_exists('Rpg_rating_ext')) {
                 } elseif ($position === 'custom') {
                     $done = self::swap($html, self::MARK_CUSTOM, $image);
                 } elseif ($position === 'footer') {
-                    $done = self::into_footer($html, $image);
+                    $done = self::into_footer($html, str_replace('margin:0.75em 0 0 0;', 'margin:0;align-self:center;', $image));
                 }
 
                 if (! $done) {
